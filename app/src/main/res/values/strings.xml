@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grabador de pantalla</string>
+    <string name="title">Grabador de pantalla</string>
+    <string name="sw_internal">Audio interno (lo que suena en el equipo)</string>
+    <string name="sw_mic">Micrófono (tu voz)</string>
+    <string name="btn_start">Iniciar grabación</string>
+    <string name="btn_stop">Detener grabación</string>
+    <string name="status_ready">Listo para grabar</string>
+    <string name="status_recording">🔴 Grabando…</string>
+    <string name="hint">Si activás las dos opciones de audio, se mezclan en el video. Con el micrófono y sin auriculares puede entrar eco del parlante. Los videos se guardan en Películas/GrabadorPantalla.</string>
+    <string name="notif_channel">Grabación de pantalla</string>
+    <string name="notif_title">Grabando pantalla</string>
+    <string name="notif_text">Tocá Detener para guardar el video</string>
+    <string name="notif_stop">Detener</string>
+</resources>
